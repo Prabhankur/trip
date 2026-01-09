@@ -4,7 +4,13 @@ import numpy as np
 
 from sklearn.model_selection import train_test_split
 
-from feature_definitions import feature_build
+# from feature_definitions import feature_build
+from feature_defnitions import feature_build
+# feature_defnitions
+
+
+# from features.feature_definitions import feature_build
+
 
 def load_data(data_path):
     # Load your dataset from a given path

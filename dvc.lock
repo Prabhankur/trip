@@ -1,0 +1,38 @@
+schema: '2.0'
+stages:
+  build_features:
+    cmd: python .\src\features\build_features.py
+    deps:
+    - path: .\data\raw\
+      hash: md5
+      md5: 07dcb976ec534725901d50758a399273.dir
+      size: 271383386
+      nfiles: 2
+    - path: .\src\features\build_features.py
+      hash: md5
+      md5: c8cc079a26879ddd90c136368d99119f
+      size: 1270
+  train_model:
+    cmd: python .\src\models\train_model.py .\data\processed\
+    deps:
+    - path: .\data\processed\
+      hash: md5
+      md5: 245b040c77757887dccd05cf59bcb13b.dir
+      size: 335293878
+      nfiles: 3
+    - path: .\src\models\train_model.py
+      hash: md5
+      md5: dfa5685a65b7f0cc727fd49de94baed9
+      size: 3828
+  push_model:
+    cmd: python .\src\models\push_model.py .\data\processed\
+    deps:
+    - path: .\models\
+      hash: md5
+      md5: b963365eb3b07020f711f4b2a49d96bc.dir
+      size: 0
+      nfiles: 2
+    - path: .\src\models\train_model.py
+      hash: md5
+      md5: dfa5685a65b7f0cc727fd49de94baed9
+      size: 3828
