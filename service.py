@@ -4,7 +4,7 @@ from fastapi import FastAPI
 from joblib import load
 from pydantic import BaseModel
 
-from src.features.feature_defnitions import feature_build
+from src.features.feature_definitions import feature_build
 
 app = FastAPI()
 
@@ -49,4 +49,4 @@ def predict(input_data: PredictionInput):
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="127.0.0.1:8080", port=8080)
+    uvicorn.run(app, host="0.0.0.0", port=8080)
