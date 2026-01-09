@@ -1,16 +1,22 @@
 stages:
   build_features:
-    cmd: python .\src\features\build_features.py
+    cmd: python -m src.features.build_features
     deps:
-    - .\data\raw\
-    - .\src\features\build_features.py
+      - data/raw
+      - src/features/build_features.py
+    outs:
+      - data/processed
+
   train_model:
-    cmd: python .\src\models\train_model.py .\data\processed\
+    cmd: python -m src.models.train_model data/processed
     deps:
-    - .\data\processed\
-    - .\src\models\train_model.py
+      - data/processed
+      - src/models/train_model.py
+    outs:
+      - models
+
   push_model:
-    cmd: python .\src\models\push_model.py .\data\processed\
+    cmd: python -m src.models.push_model data/processed
     deps:
-    - .\models\
-    - .\src\models\train_model.py
+      - models
+      - src/models/push_model.py
