@@ -4,7 +4,7 @@ from fastapi import FastAPI
 from joblib import load
 from pydantic import BaseModel
 
-from src.features.feature_definitions import feature_build
+from src.features.feature_defnitions import feature_build
 
 app = FastAPI()
 
