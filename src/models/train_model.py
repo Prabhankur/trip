@@ -82,7 +82,7 @@ def main():
     home_dir = curr_dir.parent.parent.parent
 
     input_file = sys.argv[1]
-    data_path = home_dir.as_posix() + input_file
+    data_path = home_dir.as_posix() + '/' + input_file
     output_path = home_dir.as_posix() + "/models"
     pathlib.Path(output_path).mkdir(parents=True, exist_ok=True)
 
