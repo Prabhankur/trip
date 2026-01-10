@@ -81,6 +81,14 @@ def main():
     curr_dir = pathlib.Path(__file__)
     home_dir = curr_dir.parent.parent.parent
 
+    mlflow.set_tracking_uri(f"file:///{(home_dir / 'mlruns').as_posix()}")
+    mlflow.set_experiment("trip_duration_experiment")
+
+    input_file = sys.argv[1]
+    data_path = (home_dir / input_file).as_posix()
+    output_path = (home_dir / "models").as_posix()
+    
+
     input_file = sys.argv[1]
     data_path = home_dir.as_posix() + '/' + input_file
     output_path = home_dir.as_posix() + "/models"
