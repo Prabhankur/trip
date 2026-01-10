@@ -15,9 +15,9 @@ stages:
     outs:
     - path: data/processed
       hash: md5
-      md5: 245b040c77757887dccd05cf59bcb13b.dir
-      size: 335293878
-      nfiles: 3
+      md5: d751713988987e9331980363e24189ce.dir
+      size: 0
+      nfiles: 0
   train_model:
     cmd: python -m src.models.train_model data/processed
     deps:
