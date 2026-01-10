@@ -15,8 +15,8 @@ stages:
     outs:
       - models
 
-  push_model:
-    cmd: python -m src.models.push_model data/processed
-    deps:
-      - models
-      - src/models/push_model.py
+  # push_model:
+  #   cmd: python -m src.models.push_model data/processed
+  #   deps:
+  #     - models
+  #     - src/models/push_model.py
