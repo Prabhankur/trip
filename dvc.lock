@@ -23,19 +23,19 @@ stages:
     deps:
     - path: data/processed
       hash: md5
-      md5: 245b040c77757887dccd05cf59bcb13b.dir
-      size: 335293878
-      nfiles: 3
+      md5: d751713988987e9331980363e24189ce.dir
+      size: 0
+      nfiles: 0
     - path: src/models/train_model.py
       hash: md5
-      md5: dfa5685a65b7f0cc727fd49de94baed9
-      size: 3828
+      md5: 4d8e04ee118b8df1fd2aacd0fe81082b
+      size: 4109
     outs:
     - path: models
       hash: md5
-      md5: e3ee47210375d7036d403277b7381b98.dir
-      size: 54296
-      nfiles: 2
+      md5: d751713988987e9331980363e24189ce.dir
+      size: 0
+      nfiles: 0
   push_model:
     cmd: python -m src.models.push_model data/processed
     deps:
